@@ -1,0 +1,7 @@
+- [ ] Headers validated
+- [ ] Error envelope shape
+- [ ] Error codes per policy
+- [ ] Risk/decision per policy
+- [ ] JSON log keys present
+- [ ] mvn test PASS
+- [ ] verify-orderguard PASS
